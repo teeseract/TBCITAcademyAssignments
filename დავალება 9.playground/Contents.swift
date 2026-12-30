@@ -4,7 +4,7 @@ import UIKit
 var number = 4848
 var sum = 0
 
-while number > sum {
+while number > 0 {
     sum += number % 10
     number /= 10
 }
